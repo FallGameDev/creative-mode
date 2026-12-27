@@ -1,0 +1,26 @@
+{
+  "name": "creative-mode",
+  "productName": "Creative Mode",
+  "version": "1.0.0",
+  "description": "Creative Mode photo editor",
+  "author": "FallGameDev",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --mac --universal --publish never"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "electron-builder": "^26.15.0"
+  },
+  "build": {
+    "appId": "io.github.fallgamedev.creativemode",
+    "files": ["main.js", "index.html"],
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.graphics-design",
+      "identity": "-",
+      "hardenedRuntime": false
+    }
+  }
+}
